@@ -1,3 +1,5 @@
+> **New: [Manifest 2027-00.01](MANIFEST-2027.md)**, consistency, fluency and focus. The 2026 manifest stays below, as the foundation.
+
 # Manifest 2026-00.01 
 
 > *"From having nothing but hunger to learn."*
